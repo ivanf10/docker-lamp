@@ -1,5 +1,5 @@
 <?php
-// COMENTARIO DE PRUEBA PARA GIT
+// COMENTARIO PARA GIT
 
 // ===============================
 // CONFIGURACIÓN Y CONEXIÓN A MYSQL
